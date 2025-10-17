@@ -1,0 +1,11 @@
+[2025-10-16T09:46:50.776Z] Error: "http://localhost:3000/api-docs" is not a valid JSON Schema
+Stack:
+SyntaxError: "http://localhost:3000/api-docs" is not a valid JSON Schema
+    at $RefParser.parse (C:\Users\Min Htet Thar\Desktop\task_manager\node_modules\@hey-api\json-schema-ref-parser\dist\lib\index.js:242:29)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async $RefParser.bundle (C:\Users\Min Htet Thar\Desktop\task_manager\node_modules\@hey-api\json-schema-ref-parser\dist\lib\index.js:132:9)
+    at async na (C:\Users\Min Htet Thar\Desktop\task_manager\node_modules\@hey-api\openapi-ts\dist\index.cjs:47:9979)
+    at async C:\Users\Min Htet Thar\Desktop\task_manager\node_modules\@hey-api\openapi-ts\dist\index.cjs:1352:6888
+    at async Promise.all (index 0)
+    at async LH (C:\Users\Min Htet Thar\Desktop\task_manager\node_modules\@hey-api\openapi-ts\dist\index.cjs:1352:6835)
+    at async start (C:\Users\Min Htet Thar\Desktop\task_manager\node_modules\@hey-api\openapi-ts\bin\index.cjs:132:21)
